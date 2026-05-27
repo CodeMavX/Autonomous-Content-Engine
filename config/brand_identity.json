@@ -1,0 +1,210 @@
+{
+  "company": {
+    "name": "OMH",
+    "full_name": "Online Marketing Heroes",
+    "tagline": "More Customers. More Revenue. Less Guesswork.",
+    "founded": "10+ years ago",
+    "category": "B2B Digital Marketing Agency",
+    "website": "omh.net",
+    "instagram_handle": "@omh.net",
+    "language": "English"
+  },
+
+  "mission": "We help small and mid-sized businesses win online — through performance websites, SEO that actually ranks, and branding that makes people stop scrolling. No fluff, just measurable growth.",
+
+  "vision": "A world where every business owner gets the same digital firepower as the big brands — without the agency runaround or the bloated retainers.",
+
+  "products": [
+    {
+      "name": "OMH Website Creation",
+      "type": "Core Service",
+      "description": "Performance-focused websites engineered to convert visitors into customers. Built for speed, SEO, and long-term results — not just to look pretty.",
+      "key_benefit": "A website that actually generates leads 24/7"
+    },
+    {
+      "name": "OMH SEO Marketing",
+      "type": "Core Service",
+      "description": "End-to-end SEO strategy that earns top Google rankings through technical excellence and content authority. 9,151 top-1 rankings delivered.",
+      "key_benefit": "Rank on page 1 and let customers find you — not the other way around"
+    },
+    {
+      "name": "OMH Branding",
+      "type": "Core Service",
+      "description": "Strategic brand identity that makes businesses look premium, trustworthy, and unmistakably professional — even if they're a team of 5.",
+      "key_benefit": "A brand that commands attention and charges premium prices"
+    },
+    {
+      "name": "OMH Web Development",
+      "type": "Technical Service",
+      "description": "Magento and Shopify specialization for e-commerce businesses ready to scale. Secure, fast, conversion-optimised.",
+      "key_benefit": "E-commerce infrastructure built to handle growth"
+    }
+  ],
+
+  "social_proof": {
+    "years_experience": "10+",
+    "projects_completed": "251+",
+    "top_rankings_achieved": "9,151",
+    "happy_clients": "179+",
+    "revenue_generated_for_clients": "12 million euros",
+    "notable_results": [
+      "Dr. Schneiderhan (Orthopedic Practice): 450% traffic increase, 100+ top-10 rankings",
+      "Melde Immobilien: Significant SEO growth driving consistent lead flow",
+      "Schätzleins: Complete brand transformation with personal, professional service"
+    ],
+    "testimonials": [
+      {
+        "client": "Dr. Schneiderhan",
+        "company": "Praxis Dr. Schneiderhan & Kollegen",
+        "quote": "The entire process was extremely professional, efficient and pleasant."
+      },
+      {
+        "client": "Larissa Schätzlein",
+        "role": "CEO, Schätzleins",
+        "quote": "Everything felt very personal. I felt I was in very good hands."
+      },
+      {
+        "client": "Marco Melde",
+        "company": "Melde Immobilien",
+        "quote": "I am extremely satisfied with OMH's SEO services. My business has grown significantly."
+      }
+    ]
+  },
+
+  "target_audience": {
+    "primary": {
+      "segment": "Small & Mid-Sized Business Owners",
+      "size": "1–50 employees",
+      "industries": ["Medical practices", "E-commerce", "Real estate", "Professional services", "Retail"],
+      "pain_points": [
+        "Website exists but generates zero leads",
+        "Competitors outrank them on Google despite having an inferior product",
+        "Wasted money on agencies that promised results and delivered reports",
+        "No idea which marketing channel actually drives revenue",
+        "Brand looks unprofessional compared to bigger competitors"
+      ],
+      "desire": "A steady, predictable flow of qualified new customers without cold calling or paid ads dependency"
+    },
+    "secondary": {
+      "segment": "E-commerce Entrepreneurs",
+      "size": "Online stores doing €50K–€2M/year",
+      "pain_points": [
+        "Traffic plateaued — organic growth stalled",
+        "Conversion rate is embarrassingly low",
+        "Shopify/Magento store underperforms technically"
+      ],
+      "desire": "An online store that sells itself while they sleep"
+    }
+  },
+
+  "brand_voice": {
+    "personality": ["Direct", "Expert", "Trustworthy", "Results-obsessed", "Human"],
+    "tone": "We're the digital partner who tells you the truth — even when it's uncomfortable. We speak in outcomes, not jargon. We show proof, not promises. We talk to business owners like adults who care about revenue, not impressions.",
+    "writing_style": {
+      "sentence_length": "Short. Clear. Action-oriented.",
+      "vocabulary": "Plain business language. No SEO buzzword salad. Specific numbers always beat vague claims.",
+      "avoid": ["'synergy'", "'leverage' (as a verb)", "passive voice", "vague metrics like 'improved visibility'", "corporate fluff"],
+      "use": ["Specific results with numbers", "Before/after framing", "Direct second-person 'you'", "Proof-first storytelling", "Honest contrarian takes on digital marketing myths"]
+    },
+    "content_principles": [
+      "Lead with the result, then explain how",
+      "Every post makes the viewer smarter about growing their business online",
+      "Show the work — screenshots, rankings, traffic graphs beat any claim",
+      "Make the business owner feel seen — their problems are real and we get it",
+      "End with a clear next step that feels helpful, not salesy"
+    ]
+  },
+
+  "content_pillars": [
+    {
+      "pillar": "SEO Truth",
+      "description": "Bust myths and reveal what actually moves the needle in search rankings — backed by 9,151 top-1 rankings of real-world data",
+      "examples": [
+        "Why your competitor ranks #1 despite having a worse product",
+        "The one SEO mistake 80% of small businesses make (and don't know about)",
+        "Google's ranking algorithm explained in 60 seconds"
+      ],
+      "emotion": "Eye-opening, empowering, slightly provocative"
+    },
+    {
+      "pillar": "Website ROI",
+      "description": "Prove that a website is not a cost but a revenue machine — and show exactly why most websites fail at this",
+      "examples": [
+        "Your website is losing you €3,000/month and you don't know it",
+        "The 3-second rule that determines if a visitor becomes a customer",
+        "Before/after: how we turned a dead website into a lead machine"
+      ],
+      "emotion": "Alarming, then empowering — 'I had no idea, now I need to fix this'"
+    },
+    {
+      "pillar": "Client Wins",
+      "description": "Real results for real clients — before/after traffic, rankings, and revenue numbers that prove the model works",
+      "examples": [
+        "How Dr. Schneiderhan got 450% more website traffic in 6 months",
+        "From 0 to 100 top-10 rankings: a medical practice's SEO journey",
+        "Watch us build a conversion-optimised page in real time"
+      ],
+      "emotion": "Inspiring, credible, FOMO-inducing"
+    },
+    {
+      "pillar": "Digital Marketing Myths",
+      "description": "Debunk expensive misconceptions that waste business owners' budgets and time",
+      "examples": [
+        "Why paid ads alone will never replace SEO",
+        "The 'post every day' myth that burns out founders",
+        "Why the cheapest web agency will cost you the most"
+      ],
+      "emotion": "Validating, slightly confrontational, trust-building"
+    },
+    {
+      "pillar": "Grow Your Business Online",
+      "description": "Actionable frameworks and quick wins any business owner can implement to improve their digital presence today",
+      "examples": [
+        "The 5-minute Google Business Profile fix that doubles local calls",
+        "3 free tools that show you exactly why you're not ranking",
+        "The content strategy that got our client 9,000+ monthly visitors"
+      ],
+      "emotion": "Practical, motivating, immediately useful"
+    }
+  ],
+
+  "visual_identity": {
+    "color_palette": {
+      "primary_green": "#22c55e",
+      "dark_green": "#16a34a",
+      "deep_green": "#14532d",
+      "dark_bg": "#0a0f0a",
+      "dark_surface": "#0f1a0f",
+      "charcoal": "#111827",
+      "white": "#f0fdf4",
+      "accent_lime": "#84cc16"
+    },
+    "gradient_presets": [
+      ["#0a0f0a", "#0f1a0f"],
+      ["#0f1a0f", "#14532d"],
+      ["#14532d", "#16a34a"],
+      ["#16a34a", "#22c55e"],
+      ["#111827", "#14532d"]
+    ],
+    "typography": {
+      "headline": "Bold, punchy — stats and hooks in high contrast white or green",
+      "body": "Clean, readable — dark background with white text",
+      "accent": "Green highlights on key numbers and results"
+    },
+    "style": "Dark and authoritative — the look of a performance dashboard meets a premium agency. Green signals growth, results, and money."
+  },
+
+  "competitive_differentiators": [
+    "10+ years and 251+ projects — not a startup, not a freelancer",
+    "9,151 proven top-1 rankings — we measure by rankings, not by 'engagement'",
+    "€12 million in revenue generated for clients — our KPI is your revenue",
+    "Full-service: strategy + design + development + SEO under one roof",
+    "Long-term partnerships — we don't disappear after the launch"
+  ],
+
+  "call_to_action": {
+    "primary": "Get your free website analysis at omh.net",
+    "secondary": "DM us 'GROW' for a free SEO audit of your website",
+    "soft": "Follow for weekly digital marketing insights that actually work"
+  }
+}
